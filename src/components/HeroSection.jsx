@@ -16,11 +16,11 @@ const HeroSection = () => {
           <h1 className="text-[28px] font-bold">Positivus</h1>
         </div>
         <div className="flex items-center gap-10" >
-          <h4 className="text-lg font-medium cursor-pointer">About us</h4>
-          <h4 className=" text-lg font-medium cursor-pointer">Services</h4>
-          <h4 className=" text-lg font-medium cursor-pointer">Use Cases</h4>
-          <h4 className=" text-lg font-medium cursor-pointer">Pricing</h4>
-          <h4 className=" text-lg font-medium cursor-pointer">Blog</h4>
+          {
+            ['About us', 'Services', 'Use Cases', 'Pricing', 'Blog'].map((item, index) => (
+              <h4 className=" text-lg font-medium cursor-pointer" key={index} >{item}</h4>
+            ))
+          }
           <button className="py-4 px-9 rounded-xl border-2 font-semibold cursor-pointer hover:bg-[#f1f1f1]/50 transition-all duration-300">Request a quote</button>
         </div>
       </nav>
