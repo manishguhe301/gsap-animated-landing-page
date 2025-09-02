@@ -7,31 +7,15 @@ import { companyImages } from "../../utils/constants"
 
 const HeroSection = () => {
 
-  const headerRef = useRef()
-  const headerItemsRef = useRef()
-  const heroRef = useRef()
-  const companyRef = useRef()
-
-  useGSAP(() => {
-    gsap.from(headerRef.current, {
-      y: -50,
-      opacity: 0,
-      duration: 2,
-      delay: 2,
-      stagger: 0.5
-    })
-
-    gsap.from(headerItemsRef.current, { stagger: 0.5, delay: 2 })
-  })
   return (
     <section className="h-dvh w-full relative flex  flex-col">
       {/* Header */}
-      <nav className="flex items-center justify-between py-10 " ref={headerRef}>
+      <nav className="flex items-center justify-between py-10 " >
         <div className="flex items-center gap-4">
           <img src={logo} alt="logo" className="h-9 w-9" />
           <h1 className="text-[28px] font-bold">Positivus</h1>
         </div>
-        <div className="flex items-center gap-10" ref={headerItemsRef}>
+        <div className="flex items-center gap-10" >
           <h4 className="text-lg font-medium cursor-pointer">About us</h4>
           <h4 className=" text-lg font-medium cursor-pointer">Services</h4>
           <h4 className=" text-lg font-medium cursor-pointer">Use Cases</h4>
