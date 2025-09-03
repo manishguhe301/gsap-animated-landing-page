@@ -71,3 +71,30 @@ export const caseStudiesData = [
   'For a B2B software company, we developed an SEO strategy that resulted in a first page ranking for key keywords and a 200% increase in organic traffic.',
   'For a national retail chain, we created a social media marketing campaign that increased followers by 25% and generated a 20% increase in online sales.'
 ]
+
+export const workingProcessData = [
+  {
+    processName: "Consultation",
+    description: "During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements."
+  },
+  {
+    processName: "Research and Strategy Development",
+    description: " Based on the initial consultation, we will conduct in-depth market research and develop a comprehensive marketing strategy that aligns with your business goals and objectives. This strategy will help us identify the best marketing channels and tactics to reach your target audience and drive conversions."
+  },
+  {
+    processName: "Implementation",
+    description: " Once the marketing strategy is finalized, we will implement the chosen marketing channels and tactics to ensure that your business is visible and engaging on various digital platforms. This includes creating and optimizing content, setting up social media accounts, and implementing PPC campaigns."
+  },
+  {
+    processName: "Monitoring and Optimization",
+    description: " We will monitor the performance of your marketing efforts and implement any necessary optimizations to ensure that your business continues to reach its target audience and drive conversions. This may include adjusting PPC budgets, optimizing content, and adjusting social media strategies."
+  },
+  {
+    processName: "Reporting and Communication",
+    description: "We will provide regular reporting and communication to keep you informed about the progress of your marketing efforts. This includes providing insights into key performance metrics, discussing campaign results, and making recommendations for future improvements."
+  },
+  {
+    processName: "Continual Improvement",
+    description: " We will continue to monitor and optimize your marketing efforts to ensure that your business continues to grow and succeed online. This may include implementing new marketing channels, optimizing existing channels, and analyzing data to identify areas for improvement."
+  },
+]
