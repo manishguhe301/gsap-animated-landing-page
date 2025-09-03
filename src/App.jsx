@@ -1,5 +1,6 @@
 import './App.css'
 import Banner from './components/Banner'
+import CaseStudies from './components/CaseStudies'
 import HeroSection from './components/HeroSection'
 import Services from './components/Services'
 
@@ -9,6 +10,7 @@ function App() {
       <HeroSection />
       <Services />
       <Banner />
+      <CaseStudies />
     </div>
   )
 }
