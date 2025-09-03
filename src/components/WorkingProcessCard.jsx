@@ -34,14 +34,13 @@ const WorkingProcessCard = ({
           />
         </div>
       </div>
-      {
-        isActive && (
-          <>
-            <div className='w-full h-[2px] bg-black' />
-            <p className='text-lg font-normal text-black'>{description}</p>
-          </>
-        )
-      }
+      <div
+        className={`overflow-hidden transition-all duration-500 ease-in-out ${isActive ? "max-h-40 opacity-100" : "max-h-0 opacity-0"
+          }`}
+      >
+        <div className="w-full h-[2px] bg-black mb-4" />
+        <p className="text-lg font-normal text-black">{description}</p>
+      </div>
     </div>
   )
 }
