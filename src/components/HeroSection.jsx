@@ -1,6 +1,6 @@
-import gsap from "gsap"
-import { useGSAP } from "@gsap/react"
-import { useRef } from "react"
+// import gsap from "gsap"
+// import { useGSAP } from "@gsap/react"
+// import { useRef } from "react"
 import logo from '../assets/logo.svg'
 import heroImage from '../assets/heroImage.svg'
 import { companyImages } from "../../utils/constants"
