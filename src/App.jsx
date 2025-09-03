@@ -3,6 +3,7 @@ import Banner from './components/Banner'
 import CaseStudies from './components/CaseStudies'
 import HeroSection from './components/HeroSection'
 import Services from './components/Services'
+import WorkingProcess from './components/WorkingProcess'
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Services />
       <Banner />
       <CaseStudies />
+      <WorkingProcess />
     </div>
   )
 }
