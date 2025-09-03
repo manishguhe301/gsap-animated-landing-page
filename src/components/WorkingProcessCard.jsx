@@ -13,8 +13,11 @@ const WorkingProcessCard = ({
 
   return (
     <div
-      className={`min-h-40 w-full  rounded-[44px] border-2 border-b-[6px] py-10 px-14 flex items-center justify-between transition-all duration-300 ease-in-out ${isActive ? 'bg-[#B9FF66]' : 'bg-[#F3F3F3]'}`}
-      onClick={() => setActiveIndex(index)}
+      className={`min-h-40 w-full  rounded-[44px] border-2 border-b-[6px] py-10 px-14 flex flex-col gap-[30px] items-center justify-between transition-all duration-300 ease-in-out cursor-pointer ${isActive ? 'bg-[#B9FF66]' : 'bg-[#F3F3F3]'}`}
+      onClick={() => {
+        isActive ? setActiveIndex(null) :
+          setActiveIndex(index)
+      }}
     >
       <div className="flex items-center w-full justify-between">
         <div className="flex items-center gap-6">
@@ -31,6 +34,14 @@ const WorkingProcessCard = ({
           />
         </div>
       </div>
+      {
+        isActive && (
+          <>
+            <div className='w-full h-[2px] bg-black' />
+            <p className='text-lg font-normal text-black'>{description}</p>
+          </>
+        )
+      }
     </div>
   )
 }
