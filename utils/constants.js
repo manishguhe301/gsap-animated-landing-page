@@ -12,6 +12,13 @@ import img5 from '../src/assets/services/img5.svg'
 import img6 from '../src/assets/services/img6.svg'
 import arrow1 from '../src/assets/arrow1.svg'
 import arrow2 from '../src/assets/arrow2.svg'
+import p1 from '../src/assets/team/p1.svg'
+import p2 from '../src/assets/team/p2.svg'
+import p3 from '../src/assets/team/p3.svg'
+import p4 from '../src/assets/team/p4.svg'
+import p5 from '../src/assets/team/p5.svg'
+import p6 from '../src/assets/team/p6.svg'
+
 
 export const companyImages = [amazon, drib, hub, notion, net, zoom]
 
@@ -97,4 +104,44 @@ export const workingProcessData = [
     processName: "Continual Improvement",
     description: " We will continue to monitor and optimize your marketing efforts to ensure that your business continues to grow and succeed online. This may include implementing new marketing channels, optimizing existing channels, and analyzing data to identify areas for improvement."
   },
+]
+
+export const teamMembers = [
+  {
+    name: 'John Smith',
+    img: p1,
+    designation: 'CEO and Founder',
+    description: '10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy'
+  },
+  {
+    name: 'Jane Doe',
+    img: p2,
+    designation: 'Director of Operations',
+    description: '7+ years of experience in project management and team leadership. Strong organizational and communication skills'
+  },
+  {
+    name: 'Michael Brown',
+    img: p3,
+    designation: 'Senior SEO Specialist',
+    description: '5+ years of experience in SEO and content creation. Proficient in keyword research and on-page optimization'
+  },
+  {
+    name: 'Emily Johnson',
+    img: p4,
+    designation: 'PPC Manager',
+    description: '3+ years of experience in paid search advertising. Skilled in campaign management and performance analysis'
+  },
+  {
+    name: 'Brian Williams',
+    img: p5,
+    designation: 'Social Media Specialist',
+    description: '4+ years of experience in social media marketing. Proficient in creating and scheduling content, analyzing metrics, and building engagement'
+  },
+  {
+    name: 'Sarah Kim',
+    img: p6,
+    designation: 'Content Creator',
+    description: `2+ years of experience in writing and editing
+Skilled in creating compelling, SEO- optimized content for various industries`
+  }
 ]
