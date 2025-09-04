@@ -10,7 +10,8 @@ const Banner = () => {
           Contact us today to learn more about how our digital <br />marketing services can help your business grow and <br /> succeed online.
         </p>
         <button
-          className="mt-3 py-5 px-9 bg-black text-white rounded-xl cursor-pointer font-semibold leading-7">
+          className="mt-3 py-5 px-9 bg-black text-white rounded-xl cursor-pointer font-semibold leading-7"
+        >
           Get your free proposal
         </button>
       </div>
