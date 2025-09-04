@@ -2,6 +2,7 @@ import './App.css'
 import Banner from './components/Banner'
 import CaseStudies from './components/CaseStudies'
 import ContactUs from './components/ContactUs'
+import Footer from './components/Footer'
 import HeroSection from './components/HeroSection'
 import Services from './components/Services'
 import Team from './components/Team'
@@ -17,6 +18,7 @@ function App() {
       <WorkingProcess />
       <Team />
       <ContactUs />
+      <Footer />
     </div>
   )
 }
