@@ -10,7 +10,6 @@ const ContactUs = () => {
       </div>
 
       <div className="my-20 h-[700px] bg-[#F3F3F3] rounded-[45px] pl-[100px] py-14 flex w-full justify-between  relative max-sm:py-5 max-sm:p-5 max-sm:h-full max-md:p-10 max-md:my-10">
-        {/* Left content */}
         <div className="flex flex-col justify-start gap-6 w-[50%] max-sm:w-full">
           <div className='flex flex-col  gap-1 w-full'>
             <label htmlFor="name" className='text-base  leading-7 font-medium'>Name</label>

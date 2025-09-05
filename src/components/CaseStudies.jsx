@@ -5,7 +5,6 @@ import Arrow from '../assets/arrow-case-study.svg'
 const CaseStudies = () => {
   return (
     <div className=''>
-      {/* Header Section */}
       <div className='flex flex-col sm:flex-row items-center gap-6 sm:gap-8 lg:gap-10 mb-12 sm:mb-16 lg:mb-20'>
         <h1 className='rounded-md bg-[#B9FF66] text-2xl sm:text-3xl lg:text-4xl py-1 px-2 sm:px-3 lg:px-4 font-semibold whitespace-nowrap'>
           Case Studies
@@ -15,14 +14,12 @@ const CaseStudies = () => {
         </p>
       </div>
 
-      {/* Case Studies Container */}
       <div className="min-h-[400px] sm:min-h-[350px] lg:h-80 bg-[#191A23] rounded-2xl sm:rounded-3xl lg:rounded-[44px] p-6 sm:p-8 lg:p-14 w-full flex flex-col lg:flex-row items-start justify-between gap-8 lg:gap-10">
         {caseStudiesData.map((study, index) => {
           const isLast = index === caseStudiesData.length - 1;
 
           return (
             <React.Fragment key={`${index}-${study}`}>
-              {/* Case Study Item */}
               <div className="w-full lg:flex-1 flex flex-col justify-between min-h-[120px] lg:h-full group">
                 <p className="text-base sm:text-lg font-normal text-white leading-relaxed mb-6 lg:mb-8">
                   {study}
@@ -38,7 +35,6 @@ const CaseStudies = () => {
                 </div>
               </div>
 
-              {/* Divider */}
               {!isLast && (
                 <div className="w-full h-[1px] lg:w-[1px] lg:h-full bg-white/30 lg:bg-white/50 my-4 lg:my-0 flex-shrink-0" />
               )}

@@ -8,9 +8,7 @@ const ServicesCard = ({ text1, text2, textBg, img, cardColor, arrowImg }) => {
         backgroundColor: cardColor
       }}
     >
-      {/* Content Section */}
       <div className="flex flex-col justify-between h-full w-full sm:w-auto flex-1">
-        {/* Title Section */}
         <div className="flex flex-col gap-1 mb-6 sm:mb-8 lg:mb-0">
           <p
             className={`w-fit text-xl sm:text-2xl lg:text-3xl font-semibold px-2 sm:px-1.5 py-1 sm:py-[2px] rounded-md`}
@@ -28,7 +26,6 @@ const ServicesCard = ({ text1, text2, textBg, img, cardColor, arrowImg }) => {
           </p>
         </div>
 
-        {/* Learn More Section */}
         <div className='flex items-center gap-3 sm:gap-4 h-8 sm:h-10 group-hover:scale-105 transition-all duration-300 ease-out'>
           <img
             src={arrowImg}
@@ -46,7 +43,6 @@ const ServicesCard = ({ text1, text2, textBg, img, cardColor, arrowImg }) => {
         </div>
       </div>
 
-      {/* Image Section */}
       <div className='w-full sm:w-auto h-32 sm:h-40 lg:h-[170px] sm:min-w-[160px] lg:min-w-[210px] flex justify-center sm:justify-end items-end'>
         <img
           src={img}

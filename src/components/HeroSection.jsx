@@ -9,14 +9,12 @@ const HeroSection = () => {
 
   return (
     <section className="min-h-dvh w-full relative flex flex-col">
-      {/* Header */}
       <nav className="flex items-center justify-between py-6 sm:py-8 lg:py-10">
         <div className="flex items-center gap-3 sm:gap-4">
           <img src={logo} alt="logo" className="h-7 w-7 sm:h-8 sm:w-8 lg:h-9 lg:w-9" />
           <h1 className="text-xl sm:text-2xl lg:text-[28px] font-bold">Positivus</h1>
         </div>
 
-        {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-6 lg:gap-10">
           {['About us', 'Services', 'Use Cases', 'Pricing', 'Blog'].map((item, index) => (
             <h4 className="text-base lg:text-lg font-medium cursor-pointer hover:text-gray-600 transition-colors" key={index}>
@@ -28,20 +26,16 @@ const HeroSection = () => {
           </button>
         </div>
 
-        {/* Mobile Menu Button */}
         <i className="ri-menu-line block md:hidden text-2xl sm:text-3xl cursor-pointer"></i>
       </nav>
 
-      {/* Hero Section */}
       <div className="flex-1 w-full flex flex-col lg:flex-row py-6 sm:py-8 lg:py-10 justify-between items-center lg:items-start gap-8 lg:gap-10">
 
-        {/* Content */}
         <div className="w-full lg:w-[40%] flex flex-col items-center lg:items-start gap-6 sm:gap-8 text-center lg:text-left">
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[60px] font-semibold leading-tight sm:leading-tight md:leading-tight lg:leading-[4rem]">
             Navigating the digital landscape for success
           </h1>
 
-          {/* Mobile/Tablet Image */}
           <div className="w-full max-w-md sm:max-w-lg lg:hidden">
             <img src={heroImage} alt="heroImage" className="w-full h-auto" />
           </div>
@@ -55,13 +49,11 @@ const HeroSection = () => {
           </button>
         </div>
 
-        {/* Desktop Image */}
         <div className="hidden lg:block w-[60%] relative">
           <img src={heroImage} alt="heroImage" className="w-full h-auto max-h-[500px] object-contain ml-auto" />
         </div>
       </div>
 
-      {/* Company Logos */}
       <div className="hidden sm:flex items-center justify-between gap-4 py-6 lg:py-8">
         {companyImages.map((company, index) => (
           <img
@@ -73,7 +65,6 @@ const HeroSection = () => {
         ))}
       </div>
 
-      {/* Mobile Company Logos Grid */}
       <div className="grid grid-cols-2 gap-4 py-6 sm:hidden">
         {companyImages.slice(0, 4).map((company, index) => (
           <img
