@@ -4,10 +4,10 @@ import icons from '../assets/icons.svg'
 
 const Footer = () => {
   return (
-    <div className='h-[520px] w-full bg-[#000] rounded-t-[45px] px-[60px] py-12 flex flex-col gap-14 max-md:h-full max-sm:p-5 max-md:p-10'>
+    <div className='h-[520px] w-full bg-[#000] rounded-t-[45px] px-[60px] py-12 flex flex-col gap-14 max-lg:h-full max-sm:p-5 max-md:p-10'>
       <div className="flex items-center justify-between w-full max-sm:justify-center">
         <img src={lightLogo} className='h-7' />
-        <div className="flex items-center gap-10 max-md:hidden">
+        <div className="flex items-center gap-10 max-lg:hidden">
           {
             ['About us', 'Services', 'Use Cases', 'Pricing', 'Blog'].map((item, index) => (
               <h4

@@ -10,7 +10,7 @@ import WorkingProcess from './components/WorkingProcess'
 
 function App() {
   return (
-    <div className='px-[100px] max-sm:px-10 max-md:px-15 max-lg:px-20 flex flex-col gap-20 max-sm:gap-10'>
+    <div className='px-10 sm:px-15 md:px-20 lg:px-[100px] flex flex-col gap-10 sm:gap-20'>
       <HeroSection />
       <Services />
       <Banner />

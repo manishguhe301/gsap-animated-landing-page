@@ -1,23 +1,29 @@
+// Team.jsx
 import { teamMembers } from '../../utils/constants'
 import TeamMemberCard from './TeamMemberCard'
 
 const Team = () => {
   return (
-    <div className=' flex flex-col'>
-      <div className=' flex items-center gap-10 max-sm:flex-col'>
-        <h1 className='rounded-md bg-[#B9FF66] text-4xl py-1 px-1 font-semibold'>Team</h1>
-        <p className='text-lg leading-5 max-sm:text-center w-1/3 max-md:w-1/2 max-sm:w-full'>Meet the skilled and experienced team behind our successful digital marketing strategies</p>
+    <div className='flex flex-col py-8 sm:py-12 lg:py-16'>
+      {/* Header Section */}
+      <div className='flex flex-col lg:flex-row items-center gap-6 sm:gap-8 lg:gap-10 mb-12 sm:mb-16 lg:mb-20'>
+        <h1 className='rounded-md bg-[#B9FF66] text-2xl sm:text-3xl lg:text-4xl py-1 sm:py-1.5 px-2 sm:px-3 lg:px-4 font-semibold whitespace-nowrap'>
+          Team
+        </h1>
+        <p className='text-base sm:text-lg leading-relaxed text-center lg:text-left w-full sm:w-3/4 md:w-2/3 lg:w-1/3'>
+          Meet the skilled and experienced team behind our successful digital marketing strategies
+        </p>
       </div>
-      <div className="grid grid-cols-3 gap-10 mt-20 max-md:grid-cols-1 max-sm:grid-cols-1">
-        {
-          teamMembers.map((member) => (
-            <TeamMemberCard key={member.name} {...member} />
-          ))
-        }
+
+      {/* Team Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8 lg:gap-10 mb-8 sm:mb-10 lg:mb-12">
+        {teamMembers.map((member) => (
+          <TeamMemberCard key={member.name} {...member} />
+        ))}
       </div>
-      <button
-        className="mt-10 py-5 px-28 bg-black text-white rounded-xl cursor-pointer font-semibold leading-7 self-end max-md:w-full"
-      >
+
+      {/* See All Button */}
+      <button className="w-full sm:w-auto sm:self-end py-4 px-8 sm:py-5 sm:px-16 lg:px-28 bg-black text-white rounded-xl cursor-pointer font-semibold text-sm sm:text-base hover:bg-gray-800 transition-colors duration-300">
         See all team
       </button>
     </div>
