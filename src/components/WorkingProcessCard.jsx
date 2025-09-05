@@ -13,20 +13,20 @@ const WorkingProcessCard = ({
 
   return (
     <div
-      className={`min-h-40 w-full  rounded-[44px] border-2 border-b-[6px] py-10 px-14 flex flex-col gap-[30px] items-center justify-between transition-all duration-300 ease-in-out cursor-pointer ${isActive ? 'bg-[#B9FF66]' : 'bg-[#F3F3F3]'}`}
+      className={`min-h-40 w-full  rounded-[44px] border-2 border-b-[6px] py-10 px-14 flex flex-col gap-[30px] items-center justify-between transition-all duration-300 ease-in-out cursor-pointer ${isActive ? 'bg-[#B9FF66]' : 'bg-[#F3F3F3]'} max-sm:p-5 max-sm:min-h-full`}
       onClick={() => {
         isActive ? setActiveIndex(null) :
           setActiveIndex(index)
       }}
     >
       <div className="flex items-center w-full justify-between">
-        <div className="flex items-center gap-6">
-          <h1 className='text-[60px] font-medium'>
+        <div className="flex items-center gap-6 max-sm:gap-3 max-md:max-w-[75%]">
+          <h1 className='text-[60px] font-medium max-sm:text-4xl max-md:text-5xl'>
             0{index + 1}
           </h1>
-          <p className='text-3xl font-medium text-black'>{processName}</p>
+          <p className='text-3xl font-medium text-black max-sm:text-xl'>{processName}</p>
         </div>
-        <div className="h-[50px] w-[50px] flex items-center justify-center rounded-full border-2 cursor-pointer transition-all duration-300">
+        <div className="h-[50px] w-[50px] flex items-center justify-center rounded-full border-2 cursor-pointer transition-all duration-300 max-sm:h-[40px] max-sm:w-[40px]">
           <img
             src={isActive ? minus : plus}
             alt=""
