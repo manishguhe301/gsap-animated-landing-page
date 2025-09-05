@@ -12,13 +12,13 @@ function App() {
   return (
     <div className='px-[100px] max-sm:px-10 max-md:px-15 max-lg:px-20 '>
       <HeroSection />
-      {/* <Services />
+      <Services />
       <Banner />
       <CaseStudies />
-      <WorkingProcess />
-      <Team />
-      <ContactUs />
-      <Footer /> */}
+      {/* <WorkingProcess /> */}
+      {/* <Team /> */}
+      {/* <ContactUs /> */}
+      {/* <Footer /> */}
     </div>
   )
 }

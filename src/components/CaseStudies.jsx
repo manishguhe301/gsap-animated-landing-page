@@ -6,19 +6,19 @@ const CaseStudies = () => {
   return (
     <div className='py-20'>
       <div
-        className=' flex items-center gap-10 mb-20'
+        className=' flex items-center gap-10 mb-20 max-sm:flex-col'
       >
         <h1 className='rounded-md bg-[#B9FF66] text-4xl py-1 px-1 font-semibold'>Case Studies</h1>
-        <p className='text-lg leading-5'>Explore Real-Life Examples of Our Proven Digital Marketing <br />Success through Our Case Studies</p>
+        <p className='text-lg leading-5 max-sm:text-center'>Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies</p>
       </div>
       <div
-        className="flex h-80 bg-[#191A23] rounded-[44px] p-14 w-full items-start justify-between gap-10"
+        className="flex h-80 bg-[#191A23] rounded-[44px] p-14 w-full items-start justify-between gap-10 max-sm:flex-col max-sm:h-full"
       >
         {
           caseStudiesData.map((study, index) => {
             return (
               <div
-                className="h-full flex items-center gap-16 justify-between w-full"
+                className="h-full flex items-center gap-16 justify-between w-full max-sm:flex-col max-sm:gap-8"
                 key={`${index}-${study}`}
               >
                 <div className="flex flex-col justify-between h-full group" >
@@ -37,7 +37,7 @@ const CaseStudies = () => {
                 {
                   index !== 2 &&
                   (<div
-                    className="h-full w-[1px] bg-[#fff]"
+                    className="h-full w-[1px] bg-[#fff] max-sm:h-1[1px]"
                   />)
                 }
               </div>
