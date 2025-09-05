@@ -15,7 +15,7 @@ const HeroSection = () => {
           <img src={logo} alt="logo" className="h-9 w-9" />
           <h1 className="text-[28px] font-bold">Positivus</h1>
         </div>
-        <div className="flex items-center gap-10" >
+        <div className="flex items-center gap-10 max-sm:hidden" >
           {
             ['About us', 'Services', 'Use Cases', 'Pricing', 'Blog'].map((item, index) => (
               <h4 className=" text-lg font-medium cursor-pointer" key={index} >{item}</h4>
@@ -23,33 +23,35 @@ const HeroSection = () => {
           }
           <button className="py-4 px-9 rounded-xl border-2 font-semibold cursor-pointer hover:bg-[#f1f1f1]/50 transition-all duration-300">Request a quote</button>
         </div>
+        <i class="ri-menu-line hidden text-3xl max-sm:block"></i>
       </nav>
 
       {/* Hero Section */}
       <div className="h-[80%] w-full flex py-10 justify-between relative items-start gap-10">
-        <div className="h-full w-[40%] flex flex-col items-start gap-8">
-          <h1 className="text-[60px] font-semibold leading-20">
+        <div className="h-full w-[40%] flex flex-col items-start gap-8 max-sm:w-full max-sm:gap-4">
+          <h1 className="text-[60px] font-semibold leading-20 max-sm:text-4xl max-sm:leading-10">
             Navigating the <br /> digital landscape <br /> for success
           </h1>
+          <img src={heroImage} alt="heroImage" className="h-full  hidden max-sm:block" />
           <p className="tracking-wider mt-3">
             Our digital marketing agency helps
-            businesses <br />grow and succeed online through a range of  <br /> services including SEO, PPC, social media marketing, <br />and content creation.
+            businesses grow and succeed online through a range of services including SEO, PPC, social media marketing, and content creation.
           </p>
           <button
-            className="mt-3 py-5 px-9 bg-black text-white rounded-xl cursor-pointer font-semibold">
+            className="mt-3 py-5 px-9 bg-black text-white rounded-xl cursor-pointer font-semibold max-sm:w-full">
             Book a consultation
           </button>
         </div>
-        <div className="h-[85%] w-[60%] relative">
+        <div className="h-[85%] w-[60%] relative max-sm:hidden">
           <img src={heroImage} alt="heroImage" className="h-full absolute right-0" />
         </div>
       </div>
 
       {/* Bottom */}
-      <div className="flex h-12 items-center justify-between">
+      <div className="flex h-12 items-center justify-between max-sm:grid max-sm:grid-cols-2 max-sm:h-full max-sm:gap-2 max-sm:hidden">
         {
           companyImages.map((company, index) => (
-            <img src={company} alt="company" className="h-full w-full grayscale-100" key={index} />
+            <img src={company} alt="company" className="h-full w-full max-sm:h-20 max-sm:w-20 grayscale-100" key={index} />
           ))
         }
       </div>

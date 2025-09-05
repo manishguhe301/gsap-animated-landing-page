@@ -10,15 +10,15 @@ import WorkingProcess from './components/WorkingProcess'
 
 function App() {
   return (
-    <div className='px-[100px] '>
+    <div className='px-[100px] max-sm:px-10 max-md:px-15 max-lg:px-20 '>
       <HeroSection />
-      <Services />
+      {/* <Services />
       <Banner />
       <CaseStudies />
       <WorkingProcess />
       <Team />
       <ContactUs />
-      <Footer />
+      <Footer /> */}
     </div>
   )
 }
