@@ -3,7 +3,7 @@ import linIcon from '../assets/linIcon.svg'
 
 const TeamMemberCard = ({ name, img, designation, description }) => {
   return (
-    <div className='min-h-[280px] sm:min-h-[320px] lg:min-h-[330px] w-full border-2 rounded-2xl sm:rounded-3xl lg:rounded-[45px] border-b-4 sm:border-b-[6px] p-6 sm:p-8 lg:px-9 lg:py-10 flex flex-col gap-4 sm:gap-6 lg:gap-7 relative hover:shadow-lg transition-all duration-300 group'>
+    <div className='h-[340px] sm:min-h-[320px] lg:min-h-[330px] w-full border-2 rounded-2xl sm:rounded-3xl lg:rounded-[45px] border-b-4 sm:border-b-[6px] p-6 sm:p-8 lg:px-9 lg:py-10 flex flex-col gap-4 sm:gap-6 lg:gap-7 relative hover:shadow-lg transition-all duration-300 group'>
 
       {/* Header with Image and Info */}
       <div className="flex items-center gap-3 sm:gap-4 lg:gap-5">
