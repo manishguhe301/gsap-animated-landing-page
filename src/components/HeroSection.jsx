@@ -26,6 +26,11 @@ const HeroSection = () => {
         y: 60,
         opacity: 0,
       }, "-=0.4")
+      .from(".hero-img", {
+        scale: 0.9,
+        opacity: 0,
+        duration: 1.2,
+      }, "-=0.6")
       .from(".hero-text", {
         y: 40,
         opacity: 0,
@@ -34,11 +39,7 @@ const HeroSection = () => {
         scale: 0.8,
         opacity: 0,
       }, "-=0.6")
-      .from(".hero-img", {
-        scale: 0.9,
-        opacity: 0,
-        duration: 1.2,
-      }, "-=0.6")
+
       .from(".company-logo", {
         y: 30,
         opacity: 0,
