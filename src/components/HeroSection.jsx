@@ -1,6 +1,6 @@
 import gsap from "gsap"
 import { useGSAP } from "@gsap/react"
-import { useRef } from "react"
+import { useEffect, useRef, useState } from "react"
 import logo from '../assets/logo.svg'
 import heroImage from '../assets/heroImage.svg'
 import amazon from '../assets/companies/amazon.svg'
@@ -13,6 +13,34 @@ import zoom from '../assets/companies/zoom.svg'
 const HeroSection = () => {
 
   const container = useRef()
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuRef = useRef(null);
+  const menuItemsRef = useRef([]);
+  menuItemsRef.current = [];
+
+  const addToMenuItemsRef = (el) => {
+    if (el && !menuItemsRef.current.includes(el)) {
+      menuItemsRef.current.push(el);
+    }
+  };
+
+  useEffect(() => {
+    if (menuOpen) {
+      gsap.fromTo(
+        menuRef.current,
+        { x: "100%" },
+        { x: "0%", duration: 0.6, ease: "power3.out" }
+      );
+
+      gsap.fromTo(
+        menuItemsRef.current,
+        { opacity: 0, x: 50 },
+        { opacity: 1, x: 0, stagger: 0.1, delay: 0.2, duration: 0.5, ease: "power3.out" }
+      );
+    } else {
+      gsap.to(menuRef.current, { x: "100%", duration: 0.5, ease: "power3.in" });
+    }
+  }, [menuOpen]);
 
   useGSAP(() => {
     const tl = gsap.timeline({ defaults: { ease: "power3.out", duration: 1 } })
@@ -47,6 +75,7 @@ const HeroSection = () => {
       }, "-=0.8")
   }, { scope: container })
 
+  const menuItems = ["About us", "Services", "Use Cases", "Pricing", "Blog"];
 
   return (
     <section ref={container} className="min-h-dvh w-full relative flex flex-col">
@@ -57,7 +86,7 @@ const HeroSection = () => {
         </div>
 
         <div className="hidden md:flex items-center gap-6 lg:gap-10">
-          {['About us', 'Services', 'Use Cases', 'Pricing', 'Blog'].map((item, index) => (
+          {menuItems.map((item, index) => (
             <h4 className="nav-item text-base lg:text-lg font-medium cursor-pointer hover:text-gray-600 transition-colors" key={index}>
               {item}
             </h4>
@@ -67,8 +96,31 @@ const HeroSection = () => {
           </button> */}
         </div>
 
-        <i className="ri-menu-line nav-item block md:hidden text-2xl sm:text-3xl cursor-pointer"></i>
+        {!menuOpen &&
+          (
+            <i
+              className="ri-menu-line nav-item block md:hidden text-2xl sm:text-3xl cursor-pointer" onClick={() => setMenuOpen(!menuOpen)}></i>
+          )
+        }
       </nav>
+
+      <div
+        ref={menuRef}
+        className={`fixed top-0 right-0 w-full h-screen bg-white/80 backdrop-blur-md z-50 flex flex-col items-start justify-center px-10`}
+        style={{ transform: "translateX(100%)" }}
+      >
+        <i class="ri-close-circle-fill absolute top-10 right-20 nav-item block md:hidden text-4xl sm:text-3xl cursor-pointer" onClick={() => setMenuOpen(false)}></i>
+        {menuItems.map((item, index) => (
+          <h2
+            key={index}
+            ref={addToMenuItemsRef}
+            className="text-3xl font-semibold mb-6 cursor-pointer"
+            onClick={() => setMenuOpen(false)}
+          >
+            {item}
+          </h2>
+        ))}
+      </div>
 
       <div className="flex-1 w-full flex flex-col lg:flex-row py-6 sm:py-8 lg:py-10 justify-between items-center lg:items-start gap-8 lg:gap-10">
 
