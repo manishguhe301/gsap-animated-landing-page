@@ -109,7 +109,7 @@ const HeroSection = () => {
         className={`fixed top-0 right-0 w-full h-screen bg-white/80 backdrop-blur-md z-50 flex flex-col items-start justify-center px-10`}
         style={{ transform: "translateX(100%)" }}
       >
-        <i class="ri-close-circle-fill absolute top-10 right-20 nav-item block md:hidden text-4xl sm:text-3xl cursor-pointer" onClick={() => setMenuOpen(false)}></i>
+        <i className="ri-close-circle-fill absolute top-10 right-20 nav-item block md:hidden text-4xl sm:text-3xl cursor-pointer" onClick={() => setMenuOpen(false)}></i>
         {menuItems.map((item, index) => (
           <h2
             key={index}
