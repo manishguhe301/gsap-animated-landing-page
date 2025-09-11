@@ -113,7 +113,7 @@ This project represents my journey in mastering modern web development technolog
 
 ```bash
 # Clone the repository
-git clone [https://github.com/manishguhe301/gsap-animated-landing-page.git]
+git clone https://github.com/manishguhe301/gsap-animated-landing-page.git
 
 # Navigate to project directory
 cd gsap-animated-landing-page
